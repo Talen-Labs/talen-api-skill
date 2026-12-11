@@ -1,8 +1,14 @@
 # Agent 数据查询 Skill
 
-给 Agent 一条公开链接、一个地名，或直接告诉它想查什么。它会从实时目录里选择接口，核对权限和费用，再把查到的数据带回对话。
+**让你的 Agent 拿到原本拿不到的数据。**
+
+发来一条同行的抖音视频链接，Agent 就能按需读取视频互动数据、提取口播文案、查看公开评论。你可以比较几条作品的开头，看看同行怎么介绍产品，再从评论原话里找出观众反复问的问题。
 
 ## 安装后可以这样问
+
+> 看看这条抖音视频，作者第一句怎么说？取一页公开评论，列出观众反复问的问题，每个问题附一句原话。
+
+Agent 会分别查询口播和评论，在预算内按需取数。你也可以先问「取一页评论多少钱」，它会先给报价。
 
 > 帮我读一下 https://x.com/jack/status/20 ，给我正文和作者。
 
@@ -12,9 +18,11 @@
 
 这句话需要查询**实时天气**。Agent 使用 `weather-current`；遇到地名歧义，可以先用 `weather-location` 确定经纬度。天气查询当前单价为 0 元，需要客户 Key。回答带上观测时间和 OpenWeather 来源。
 
-> 这条抖音视频的观众在问什么？先告诉我取一页评论多少钱。
+## 还能查哪些数据
 
-这次要的是**评论原文**。Agent 检查链接能匹配哪个评论接口、实际取多少条、这一页怎么计费。用户只问报价时，到这里就能回答。已有执行授权时，再按预算取评论并归纳问题。
+- **电商研究**可以从小红书入手，查某个品类有哪些带货主播，或看某个商品关键词的搜索热度。
+- 查 **TikTok（TK）** 时，可通过[飞书字段捷径](https://api.talenlabs.com/check)查看作品数据、公开评论和文案的接入方式。这个 Skill 的公开 API 目前提供固定演示，常规作品和评论接口待开放。
+- **工商数据**方面，企业登记查询暂未列入公开工具目录。可用接口以[实时目录](https://api.talenlabs.com/api-hub/v1/tools)为准。
 
 ## 安装
 
@@ -28,7 +36,7 @@ git clone https://github.com/Talen-Labs/talen-api-skill.git ~/.codex/skills/tale
 git clone https://github.com/Talen-Labs/talen-api-skill.git ~/.claude/skills/talen-api-skill
 ```
 
-随包客户端需要 Node.js 18.12 或更高版本，无需安装 npm 依赖。第一条 X 示例可以匿名体验。需要鉴权的接口共用一个客户 Key。在运行 Agent 的环境中配置 `TALEN_API_KEY`，或通过客户端连接远程 MCP。可用接口取决于这把 Key 的权限。[密钥管理](https://api.talenlabs.com/api-hub/console/token) · [MCP 接入](https://api.talenlabs.com/api-hub/agent)
+随包客户端需要 Node.js 18.12 或更高版本，无需安装 npm 依赖。上面的 X 帖子示例可以匿名体验。需要鉴权的接口共用一个客户 Key。在运行 Agent 的环境中配置 `TALEN_API_KEY`，或通过客户端连接远程 MCP。可用接口取决于这把 Key 的权限。[密钥管理](https://api.talenlabs.com/api-hub/console/token) · [MCP 接入](https://api.talenlabs.com/api-hub/agent)
 
 ## 看它怎么选接口
 
