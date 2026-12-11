@@ -8,15 +8,15 @@
 
 > 看看这条抖音视频，作者第一句怎么说？取一页公开评论，列出观众反复问的问题，每个问题附一句原话。
 
-Agent 会分别查询口播和评论，在预算内按需取数。你也可以先问「取一页评论多少钱」，它会先给报价。
+Agent 会摘出作者的开场白，把这一页里问同一件事的评论归到一起，标出条数并附上原话。你可以接着问：「哪些问题视频里没讲清，值得单独拍一期？」
 
 > 帮我读一下 https://x.com/jack/status/20 ，给我正文和作者。
 
-这句话需要查询**帖子详情**。Agent 通过 `x-public-post` 读取这条链接。在无需 Key 的实测中，接口返回作者 `jack`，正文为 “just setting up my twttr”，费用为 0 元。你可以换成其他公开帖子。
+这条帖子的作者是 `jack`，正文只有一句：“just setting up my twttr”。换成你正在研究的公开帖子，也可以让 Agent 一起列出点赞数和转发数。
 
 > 杭州现在多少度？告诉我观测时间。
 
-这句话需要查询**实时天气**。Agent 使用 `weather-current`；遇到地名歧义，可以先用 `weather-location` 确定经纬度。天气查询当前单价为 0 元，需要客户 Key。回答带上观测时间和 OpenWeather 来源。
+Agent 会返回杭州的气温、观测时间和数据来源 OpenWeather。遇到重名的地点，可以加上省份或直接给经纬度。天气查询需要客户 Key。
 
 ## 还能查哪些数据
 
@@ -40,7 +40,7 @@ git clone https://github.com/Talen-Labs/talen-api-skill.git ~/.claude/skills/tal
 
 ## 看它怎么选接口
 
-在仓库目录运行。前两行只查目录、校验参数；最后一行实际取数，最高单价为 0 元。
+在仓库目录运行下面三行命令，依次查找接口、校验帖子链接、读取正文和作者。
 
 ```sh
 node scripts/cli.mjs discover 'X 帖子' --platform X
@@ -52,4 +52,4 @@ node scripts/cli.mjs run x-public-post --url 'https://x.com/jack/status/20' --ma
 
 ## 维护与服务
 
-本项目由工具怪 Talen 维护并提供在线数据服务。客户端和调用说明采用 [MIT 许可证](LICENSE)。在线查询按对应接口的报价和实际回执结算。[平台服务](https://api.talenlabs.com/api-hub/) · [维护者主页](https://jjr.youbanghulian.com.cn/)
+本项目由工具怪 Talen 维护并提供在线数据服务。客户端和调用说明采用 [MIT 许可证](LICENSE)。接口的使用条件见[接入说明](references/protocols.md)。[平台服务](https://api.talenlabs.com/api-hub/) · [维护者主页](https://jjr.youbanghulian.com.cn/)
