@@ -1,6 +1,6 @@
-# 工具怪 API Skill
+# Agent 数据查询 Skill
 
-让 Agent 按任务选用工具怪 API。你可以给它一条帖子链接、一个地名，或者只说想拿什么数据。它会查平台当天的工具目录，找到对应接口，核对输入、价格和权限，再把结果带回对话。各项需要鉴权的服务共用一个客户 API Key，实际权限以该 Key 为准。
+给 Agent 一条公开链接、一个地名，或直接告诉它想查什么。它会从实时目录里选择接口，核对权限和费用，再把查到的数据带回对话。
 
 ## 安装后可以这样问
 
@@ -28,7 +28,7 @@ git clone https://github.com/Talen-Labs/talen-api-skill.git ~/.codex/skills/tale
 git clone https://github.com/Talen-Labs/talen-api-skill.git ~/.claude/skills/talen-api-skill
 ```
 
-随包客户端需要 Node.js 18.12 或更高版本，无需安装 npm 依赖。第一条 X 示例可以匿名体验。要用客户 Key，在运行 Agent 的环境中配置 `TALEN_API_KEY`。支持远程 MCP 的客户端也可以连接工具怪服务。[密钥管理](https://api.talenlabs.com/api-hub/console/token) · [MCP 接入](https://api.talenlabs.com/api-hub/agent)
+随包客户端需要 Node.js 18.12 或更高版本，无需安装 npm 依赖。第一条 X 示例可以匿名体验。需要鉴权的接口共用一个客户 Key。在运行 Agent 的环境中配置 `TALEN_API_KEY`，或通过客户端连接远程 MCP。可用接口取决于这把 Key 的权限。[密钥管理](https://api.talenlabs.com/api-hub/console/token) · [MCP 接入](https://api.talenlabs.com/api-hub/agent)
 
 ## 看它怎么选接口
 
@@ -44,4 +44,4 @@ node scripts/cli.mjs run x-public-post --url 'https://x.com/jack/status/20' --ma
 
 ## 维护与服务
 
-本项目由 **工具怪 Talen** 维护。客户端和调用说明采用 [MIT 许可证](LICENSE)。在线数据由工具怪 API 提供，费用按对应接口的报价和实际回执结算。[平台服务](https://api.talenlabs.com/api-hub/) · [维护者主页](https://jjr.youbanghulian.com.cn/)
+本项目由工具怪 Talen 维护并提供在线数据服务。客户端和调用说明采用 [MIT 许可证](LICENSE)。在线查询按对应接口的报价和实际回执结算。[平台服务](https://api.talenlabs.com/api-hub/) · [维护者主页](https://jjr.youbanghulian.com.cn/)
