@@ -95,3 +95,16 @@
 ## 数据处理实操
 
 - [抖音作品编号末尾是 4218，为什么进了 JavaScript 就变成 4000？](workflows/short-video-id-javascript.md)
+- [评论区出现三次“求链接”，报告里能写百分之多少？](workflows/sampling-frame.md)
+- [两条视频的互动率都是百分数，为什么一平均就错了？](workflows/weighted-engagement.md)
+- [今天查到的播放数比昨天小，周报要把负数改成零吗？](workflows/negative-counter-delta.md)
+- [三条作品加上五条评论，为什么总播放量翻倍了？](workflows/duplicate-expansion.md)
+- [热门榜的位置掉了还是只跌出了这次读取的第一页？](workflows/partial-rank.md)
+- [飞书批量回填口播时，怎样留下同事刚改好的那句话？](workflows/protect-human-edit.md)
+- [AI 写的选题报告里，这句「原话」真的能在抖音口播里找到吗？](workflows/quoted-evidence.md)
+- [一段短视频转写更新后，怎样只找出需要重新听的词？](workflows/transcript-change-review.md)
+- [交给飞书 20 条短视频，怎样找出结果表里完全没出现的那几行？](workflows/batch-input-reconciliation.md)
+- [飞书里的三行口播，为什么导出 CSV 后看起来变成了五行？](workflows/csv-roundtrip.md)
+- [一条 00:10 发布的作品为什么进了昨天的短视频日报？](workflows/timezone-day.md)
+- [同事把「原片链接」改名后，怎样在读错整批飞书数据前停下来？](workflows/schema-rename.md)
+- [怎样让选题周报在一个月后还能复现当时看到的播放量？](workflows/asof-replay.md)
