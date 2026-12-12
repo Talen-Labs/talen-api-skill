@@ -91,3 +91,7 @@
 - [如何区分两个同名的小红书博主](api/xiaohongshu-profile.md)
 - [找相似博主时怎样防止候选名单越扩越偏](api/xiaohongshu-similar-creators.md)
 - [怎样区分小红书视频口播与笔记图文文案](api/xiaohongshu-video-transcript.md)
+
+## 数据处理实操
+
+- [抖音作品编号末尾是 4218，为什么进了 JavaScript 就变成 4000？](workflows/short-video-id-javascript.md)
