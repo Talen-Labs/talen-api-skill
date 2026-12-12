@@ -116,3 +116,12 @@
 - [抽五条口播给两位编辑验收，怎样保证他们各自打开的是同一批？](workflows/repeatable-audit.md)
 - [五分钟里查两次 B 站数据，为什么历史表只该留一个观测点？](workflows/observation-clock.md)
 - [想接「短视频数据接口」，怎样从返回字段里挑到真正要的工具？](workflows/selection-by-required-output.md)
+
+## B 站专栏与延伸实操
+
+- [同一条 B 站视频，两次查到的播放量为什么不同？](https://github.com/Talen-Labs/viral-content-skill/blob/main/guides/bilibili-public-counters.md)
+- [B站视频多了10条评论，我能知道大家在讨论什么吗？](https://www.bilibili.com/opus/1280838356723302418)
+- [同一个 BV 号，为什么我拿到的是另一集字幕？](https://www.bilibili.com/opus/1280850090584440851)
+- [把 B 站收藏夹做成学习清单，刷新后还留得住“已学完”吗？](https://www.bilibili.com/opus/1280850116339564550)
+- [视频剪掉前 12 秒，旧字幕该往前挪多少？](https://www.bilibili.com/opus/1280852495767175238)
+- [想比较两期 B 站投稿，为什么我先把播放量高的那期移出了表？](https://www.bilibili.com/opus/1280852500024393734)
