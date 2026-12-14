@@ -2,6 +2,12 @@
 
 按正在处理的问题选一篇。接口文章给出可运行的参数检查、正式请求格式和验收方法。文中的报价与平台能力以工具页面的当前说明为准。
 
+## 直接用网页版
+
+[TalenLabs 创作者工具](https://api.talenlabs.com/api-hub/creator-tools)按任务提供输入框。拿到视频链接，可以先[把口播转成文字](https://api.talenlabs.com/api-hub/video-to-text)、[导出评论到 Excel](https://api.talenlabs.com/api-hub/comment-export)或[核对单条作品数据](https://api.talenlabs.com/api-hub/post-data)。找选题时可以[查看作者近期作品](https://api.talenlabs.com/api-hub/creator-posts)，或按行业查[抖音低粉爆款](https://api.talenlabs.com/api-hub/douyin-hits)。
+
+做小红书投放前，可先比较[关键词指数](https://api.talenlabs.com/api-hub/keyword-insights)，再分别查看商业博主的[粉丝画像](https://api.talenlabs.com/api-hub/creator-audience)和[达人报价](https://api.talenlabs.com/api-hub/creator-rates)。试用范围与用量以各工具页为准。
+
 ## B站
 
 - [如何按单集整理 B 站番剧评论](api/bilibili-bangumi-comments.md)

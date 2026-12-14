@@ -4,6 +4,19 @@
 
 发来一条同行的抖音视频链接，Agent 就能按需读取视频互动数据、提取口播文案、查看公开评论。你可以比较几条作品的开头，看看同行怎么介绍产品，再从评论原话里找出观众反复问的问题。
 
+## 先在浏览器里查一条
+
+打开 [TalenLabs 创作者工具](https://api.talenlabs.com/api-hub/creator-tools)即可使用网页版，无需安装 Skill。按你手里的材料选入口。
+
+| 你手里有 | 可以直接做什么 |
+| --- | --- |
+| 一条视频链接 | [提取口播文案或已有字幕](https://api.talenlabs.com/api-hub/video-to-text)，或把[公开一级评论导出到 Excel](https://api.talenlabs.com/api-hub/comment-export) |
+| 一条作品或一个作者主页 | [查单条作品的互动数据](https://api.talenlabs.com/api-hub/post-data)，或[列出作者近期作品](https://api.talenlabs.com/api-hub/creator-posts) |
+| 一个行业或选题词 | 查[抖音低粉爆款](https://api.talenlabs.com/api-hub/douyin-hits)，或比较[小红书关键词指数](https://api.talenlabs.com/api-hub/keyword-insights) |
+| 一位开通商业合作的小红书博主 | 看[粉丝画像](https://api.talenlabs.com/api-hub/creator-audience)，再核对[图文和视频报价](https://api.talenlabs.com/api-hub/creator-rates) |
+
+已有工具怪 API Key，可以在[全能接口调用器](https://api.talenlabs.com/api-hub/tool-by-code)里按功能名查参数并试跑。网页版的试用、登录和计费条件见各工具页。
+
 ## 安装后可以这样问
 
 > 看看这条抖音视频，作者第一句怎么说？取一页公开评论，列出观众反复问的问题，每个问题附一句原话。
