@@ -1,9 +1,9 @@
 ---
 name: talen-creator-budget
-display_name: 小红书达人投放比价
-display_name_en: Xiaohongshu Creator Budget
-description: 比较小红书商业合作博主的图文、视频报价和阅读中位数，按预算选达人。{{summary}}
-description_zh: 比较小红书商业合作博主的图文、视频报价和阅读中位数，按预算选达人。{{summary}}
+display_name: 达人报价与投放比价
+display_name_en: Creator Budget Comparison
+description: 比较小红书商业合作博主的图文和视频报价，按阅读中位数估算千次阅读成本，筛出预算内达人。{{summary}}
+description_zh: 比较小红书商业合作博主的图文和视频报价，按阅读中位数估算千次阅读成本，筛出预算内达人。{{summary}}
 description_en: Compare creator quotes, median reads and budget fit using public Xiaohongshu commercial profiles.
 examples_zh:
   - "预算 5000 元，看看这两位博主哪个更适合图文投放。"
@@ -13,11 +13,11 @@ examples_en:
   - "Compare two creators for a photo campaign."
   - "Estimate video cost per thousand reads."
   - "Compare my local quote files offline."
-version: 1.0.2
+version: 1.0.3
 author: 友帮互联（北京）科技有限公司
 ---
 
-# 小红书达人投放比价
+# 达人报价与投放比价
 
 {{query}}
 

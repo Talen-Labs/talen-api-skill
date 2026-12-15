@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build five independent WorkBuddy archives from one client. No network access."""
+"""Build standalone WorkBuddy archives from one client. No network access."""
 
 import argparse
 import hashlib
@@ -21,6 +21,14 @@ EXTRAS = {
     "talen-douyin-radar": ("scripts/rank.mjs",),
     "talen-creator-budget": ("scripts/compare.mjs",),
     "talen-subtitle-kit": ("scripts/subtitles.mjs",),
+    "talen-hot-digest": ("scripts/digest.mjs",),
+    "talen-xhs-keywords": ("scripts/keywords.mjs",),
+    "talen-channels-research": ("scripts/benchmark.mjs",),
+    "talen-account-benchmark": ("scripts/benchmark.mjs",),
+    "talen-bili-learning": ("scripts/timeline.mjs",),
+    "talen-global-video": ("scripts/topics.mjs",),
+    "talen-media-report": ("scripts/delta.mjs",),
+    "talen-live-scout": ("scripts/scout.mjs",),
 }
 PRIVATE = re.compile(
     r"/Users/[^/\s]+/|/home/[^/\s]+/|[A-Z]:\\Users\\[^\\]+\\"
@@ -92,7 +100,7 @@ def build(output):
     website = public_file(ROOT / "references/website.md")
     fields = fragments(shared["references/billing.md"].decode())
     output.mkdir(parents=True, exist_ok=True)
-    # Stage all five before replacing any previous archives.
+    # Stage every package before replacing any previous archives.
     with TemporaryDirectory(dir=output) as tmp:
         for slug, names in EXTRAS.items():
             files = {**shared, "SKILL.md": skill_text(slug, fields)}

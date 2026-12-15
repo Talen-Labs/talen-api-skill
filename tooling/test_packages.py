@@ -17,7 +17,8 @@ class Packages(unittest.TestCase):
             build_site.build_site(ROOT/'tooling/agent', ROOT, out/'site')
             core = (ROOT/'scripts/cli.mjs').read_bytes()
             self.assertEqual((out/'site/cli.mjs').read_bytes(), core)
-            self.assertEqual(len(list(out.glob('*.zip'))), 5)
+            self.assertEqual({p.stem for p in out.glob('*.zip')}, set(build_skills.EXTRAS))
+            self.assertEqual({p.name for p in build_skills.TEMPLATES.iterdir() if p.is_dir()},set(build_skills.EXTRAS))
             self.assertEqual((ROOT/'references/billing.md').read_bytes(),
                              build_skills.public_file(ROOT/'references/billing.md'))
             for slug in build_skills.EXTRAS:

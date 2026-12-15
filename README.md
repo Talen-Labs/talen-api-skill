@@ -16,6 +16,25 @@ WorkBuddy 电脑端打开「技能 → 添加技能 → 上传技能」，直接
 
 发来一条同行的抖音视频链接，Agent 就能按需读取视频互动数据、提取口播文案、查看公开评论。你可以比较几条作品的开头，看看同行怎么介绍产品，再从评论原话里找出观众反复问的问题。
 
+## 只想解决一件事时
+
+可以直接下载下面的专项技能。每个 ZIP 都能独立导入，和通用版共享同一份设备试用额度。这里提供手动安装包，WorkBuddy 市场的版本和上架时间以平台展示为准。
+
+| 按任务下载 | 适合做什么 |
+| --- | --- |
+| [今日热搜榜与热点日报](https://github.com/Talen-Labs/talen-api-skill/releases/latest/download/talen-hot-digest.zip) | 汇总抖音、微博和 B 站热搜，找出多个榜单都出现的词 |
+| [关键词挖掘与笔记SEO](https://github.com/Talen-Labs/talen-api-skill/releases/latest/download/talen-xhs-keywords.zip) | 从小红书下拉词找长尾问题，核对搜索指数 |
+| [短视频账号诊断与对标分析](https://github.com/Talen-Labs/talen-api-skill/releases/latest/download/talen-account-benchmark.zip) | 比较抖音账号近期的更新节奏和典型点赞数 |
+| [爆款视频搜索与同行分析](https://github.com/Talen-Labs/talen-api-skill/releases/latest/download/talen-channels-research.zip) | 搜索视频号同行作品，按赞数和作者整理样本 |
+| [视频总结与时间戳笔记](https://github.com/Talen-Labs/talen-api-skill/releases/latest/download/talen-bili-learning.zip) | 把 B 站公开字幕整理为可跳转的学习笔记 |
+| [出海短视频搜索与选题](https://github.com/Talen-Labs/talen-api-skill/releases/latest/download/talen-global-video.zip) | 对比 TikTok 与 YouTube 的商品视频选题 |
+| [直播带货达人筛选](https://github.com/Talen-Labs/talen-api-skill/releases/latest/download/talen-live-scout.zip) | 按粉丝与直播表现筛选小红书带货主播 |
+| [新媒体数据日报与周报](https://github.com/Talen-Labs/talen-api-skill/releases/latest/download/talen-media-report.zip) | 按作品编号计算两次抖音数据快照之间的净变化 |
+| [抖音低粉爆款选题](https://github.com/Talen-Labs/talen-api-skill/releases/latest/download/talen-douyin-radar.zip) | 找出抖音低粉高播放作品 |
+| [达人报价与投放比价](https://github.com/Talen-Labs/talen-api-skill/releases/latest/download/talen-creator-budget.zip) | 按合作报价和阅读中位数筛选小红书博主 |
+| [社媒评论洞察](https://github.com/Talen-Labs/talen-api-skill/releases/latest/download/social-comment-insight-pro.zip) | 从公开评论提炼读者疑问与原话 |
+| [视频转文字与字幕整理](https://github.com/Talen-Labs/talen-api-skill/releases/latest/download/talen-subtitle-kit.zip) | 提取口播或整理字幕文件 |
+
 ## 先在浏览器里查一条
 
 打开 [TalenLabs 创作者工具](https://api.talenlabs.com/api-hub/creator-tools)即可使用网页版，无需安装 Skill。按你手里的材料选入口。
