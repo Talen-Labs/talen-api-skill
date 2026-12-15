@@ -1,6 +1,6 @@
 # TalenLabs · 社媒数据查询 Skill
 
-**[下载 WorkBuddy 安装包](https://github.com/Talen-Labs/talen-api-skill/releases/latest/download/talenlabs.zip)** · [官网创作者工具](https://api.talenlabs.com/api-hub/creator-tools) · [其他专项技能](https://github.com/Talen-Labs/talen-api-skill/releases/latest)
+**[下载 WorkBuddy 安装包](https://github.com/Talen-Labs/talen-api-skill/releases/latest/download/talenlabs.zip)** · [官网备用下载](https://api.talenlabs.com/api-hub/agent) · [官网创作者工具](https://api.talenlabs.com/api-hub/creator-tools) · [其他专项技能](https://github.com/Talen-Labs/talen-api-skill/releases/latest)
 
 WorkBuddy 电脑端打开「技能 → 添加技能 → 上传技能」，直接选上面的 `talenlabs.zip`。用 Codex、Claude Code 或 Cursor 时，可以安装这个仓库。两种安装方式选一种即可。需要 Node.js 18.12 或更高版本。
 
@@ -103,6 +103,10 @@ node scripts/cli.mjs run x-public-post --url 'https://x.com/jack/status/20' --ma
 ```
 
 想看平台还开放了什么，可以运行 `node scripts/cli.mjs catalog`。目录会随平台更新。调用前以目标接口的实时状态为准；固定演示、待开放的接口和需要特定权限的工具都有各自的使用条件。[Skill 调用规则](SKILL.md) · [如何从需求选择接口](references/routing.md) · [MCP、REST 与模型接入](references/protocols.md)
+
+## 检查版本
+
+在技能目录里运行 `node scripts/cli.mjs version`。官网接入包使用 `node cli.mjs version`。只读取本地文件，不查账号、不联网。两边输出的 `sha256` 相同，说明运行的是同一份核心代码。你也可以对助手说「帮我检查 TalenLabs 核心版本，只查本地」。
 
 ## 更新安装
 

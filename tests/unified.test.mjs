@@ -189,3 +189,12 @@ test('invalid and mixed site budgets stop before claiming or spending anything',
     await run(['run', 'xiaohongshu-comments', '--url', note, ...args], { fail: true });
   assert.equal(calls.length, 0);
 });
+
+test('version identifies the local core without claiming points or making requests', async (t) => {
+  const { calls, run } = await fixture(t);
+  const { createHash } = await import('node:crypto');
+  const { readFile } = await import('node:fs/promises');
+  const expected = createHash('sha256').update(await readFile(cli)).digest('hex');
+  assert.equal((await run(['version'])).sha256, expected);
+  assert.equal(calls.length, 0);
+});

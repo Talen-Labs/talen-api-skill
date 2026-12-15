@@ -13,7 +13,7 @@ examples_en:
   - "Find relevant public videos and estimate the cost of analyzing one comment page."
   - "Analyze comments from this public Douyin or Bilibili video and suggest topics."
   - "Cluster the comments I pasted and turn them into content ideas."
-version: 1.2.1
+version: 1.2.2
 author: 友帮互联（北京）科技有限公司
 ---
 

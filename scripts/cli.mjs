@@ -22,7 +22,7 @@ const usage = `工具怪 API · Node.js 18.12+
                  [--max-points 整单点数上限 | --max-cny 旧版单次限价 | --allow-model-billing] [--idempotency-key 业务编号] [--async] [--wait] [--wait-timeout 秒]
   node cli.mjs status <运行编号> [--wait] [--wait-timeout 秒]
   node cli.mjs runs [--limit 1–100] [--cursor 游标] [--scope async|all]
-  node cli.mjs catalog | plans | trial
+  node cli.mjs catalog | plans | trial | version
   node cli.mjs site-preview <任务> <链接或关键词> [--count 条数] [--period 小时]
   node cli.mjs site-run <任务> <链接或关键词> --max-points 预查点数 [--count 条数] [--period 小时] [--async]
   node cli.mjs site-status <官网任务编号> [--wait]
@@ -456,6 +456,11 @@ async function main() {
   const [command, ...args] = process.argv.slice(2);
   if (!command || command === 'help' || command === '--help' || args.includes('--help')) {
     console.log(usage);
+    return;
+  }
+  if (command === 'version' || command === '--version') {
+    const sha256 = createHash('sha256').update(await readFile(new URL(import.meta.url))).digest('hex');
+    console.log(JSON.stringify({ name: 'TalenLabs', sha256, node: process.versions.node }));
     return;
   }
   if (!Object.hasOwn(optionSets, command)) throw Error('未知命令。运行 node cli.mjs --help 查看用法。');

@@ -13,7 +13,7 @@ examples_en:
   - "Transcribe a public Douyin video."
   - "Find three clips in existing Bilibili subtitles."
   - "Clean my SRT into a plain transcript."
-version: 1.0.1
+version: 1.0.2
 author: 友帮互联（北京）科技有限公司
 ---
 
