@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "talen": {
+      "type": "streamableHttp",
+      "url": "https://api.talenlabs.com/api-hub/mcp",
+      "headers": {
+        "Authorization": "Bearer 在本机填写自己的工具怪客户密钥"
+      }
+    }
+  }
+}

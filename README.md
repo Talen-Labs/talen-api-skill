@@ -1,6 +1,18 @@
-# Agent 数据查询 Skill
+# TalenLabs · 社媒数据查询 Skill
 
-**让你的 Agent 拿到原本拿不到的数据。**
+**[下载 WorkBuddy 安装包](https://github.com/Talen-Labs/talen-api-skill/releases/latest/download/talenlabs.zip)** · [官网创作者工具](https://api.talenlabs.com/api-hub/creator-tools) · [其他专项技能](https://github.com/Talen-Labs/talen-api-skill/releases/latest)
+
+WorkBuddy 电脑端打开「技能 → 添加技能 → 上传技能」，直接选上面的 `talenlabs.zip`。用 Codex、Claude Code 或 Cursor 时，可以安装这个仓库。两种安装方式选一种即可。需要 Node.js 18.12 或更高版本。
+
+- 同一设备的 TalenLabs 系列技能共享一次 1000 点免注册试用，首次查余额或按点取数时领取。受网络和当日试用额度限制。安装多个技能不会重复赠送。
+- [注册](https://api.talenlabs.com/api-hub/register)后免费版每月 1000 点。在本机配置[本人 API Key](https://api.talenlabs.com/api-hub/console/token) 后，与官网共享账号点数。设备赠点与账号点数分开使用。请勿把密钥发在对话里。
+- 先核对点数，再决定是否运行。没有点数时可查看[套餐与充值](https://api.talenlabs.com/api-hub/plans)或联系微信 **langnaqi**。不会自动改用钱包。WorkBuddy 自身的模型费用由 WorkBuddy 单独计算。
+
+## 试试查询评论
+
+> 用 TalenLabs 看看这篇小红书笔记下大家都在问什么。先告诉我最多扣多少点，再决定是否查询。
+
+粘贴笔记链接即可。小红书分享短链走[官网评论导出](https://api.talenlabs.com/api-hub/comment-export)，一次最多查 20 条公开一级评论。只按取得的评论分析，不把网页显示的总数当作已读取的条数。
 
 发来一条同行的抖音视频链接，Agent 就能按需读取视频互动数据、提取口播文案、查看公开评论。你可以比较几条作品的开头，看看同行怎么介绍产品，再从评论原话里找出观众反复问的问题。
 
@@ -16,6 +28,12 @@
 | 一位开通商业合作的小红书博主 | 看[粉丝画像](https://api.talenlabs.com/api-hub/creator-audience)，再核对[图文和视频报价](https://api.talenlabs.com/api-hub/creator-rates) |
 
 已有工具怪 API Key，可以在[全能接口调用器](https://api.talenlabs.com/api-hub/tool-by-code)里按功能名查参数并试跑。网页版的试用、登录和计费条件见各工具页。
+
+## 长视频怎样算点数？
+
+可以先问「这条 30 分钟的视频提取全文要多少点？先报个价」。支持按时长扣点的接口会按整条视频估算，30 分钟按 1,800 秒算，取作品的费用只算一次。一个账号下的 Key 共享点数。已有字幕可以直接读取时，按字幕接口单独报价。
+
+普通 API 和 Skill 的抖音、小红书口播转写按实际时长扣点，可处理超过 5 分钟的视频。飞书字段捷径仍限 5 分钟。详见[文案提取与长视频计费](references/transcription.md)。
 
 ## 安装后可以这样问
 
@@ -46,7 +64,7 @@ Agent 会返回杭州的气温、观测时间和数据来源 OpenWeather。遇�
 ## 还能查哪些数据
 
 - **电商研究**可以从小红书入手，查某个品类有哪些带货主播，或看某个商品关键词的搜索热度。
-- 查 **TikTok（TK）** 时，可通过[飞书字段捷径](https://api.talenlabs.com/check)查看作品数据、公开评论和文案的接入方式。这个 Skill 的公开 API 目前提供固定演示，常规作品和评论接口待开放。
+- 查 **TikTok** 作品、评论或字幕时，先核对[官网任务](references/website.md)的实时状态和报价。通用 API 目录里的同名演示不能代替真实查询。[飞书字段捷径](https://api.talenlabs.com/check)使用独立套餐。
 
 [按场景阅读 TalenLabs 实操教程](guides/README.md)，内含各平台参数、响应字段和可复查的例子。
 
@@ -64,6 +82,16 @@ git clone https://github.com/Talen-Labs/talen-api-skill.git ~/.claude/skills/tal
 
 随包客户端需要 Node.js 18.12 或更高版本，无需安装 npm 依赖。上面的 X 帖子示例可以匿名体验。需要鉴权的接口共用一个客户 Key。在运行 Agent 的环境中配置 `TALEN_API_KEY`，或通过客户端连接远程 MCP。可用接口取决于这把 Key 的权限。[密钥管理](https://api.talenlabs.com/api-hub/console/token) · [MCP 接入](https://api.talenlabs.com/api-hub/agent)
 
+## 核对点数和状态
+
+```sh
+node scripts/cli.mjs plans
+node scripts/cli.mjs balance
+node scripts/cli.mjs site-preview comments "在这里替换为公开小红书笔记链接" --count 20
+```
+
+官网任务用同一组输入和预查返回的 `points` 作为 `site-run` 的 `--max-points`，用 `site-status` 查结果。通用接口用 `inspect` 查看 `point_price`，用 `run --max-points` 限制整单点数，具体以实际回执为准。部分功能需要正式账号或单独权限。旧版 `--max-cny` 按人民币单次限价，不能与点数混用。MCP 连接使用本人授权。
+
 ## 看它怎么选接口
 
 在仓库目录运行下面三行命令，依次查找接口、校验帖子链接、读取正文和作者。
@@ -75,6 +103,10 @@ node scripts/cli.mjs run x-public-post --url 'https://x.com/jack/status/20' --ma
 ```
 
 想看平台还开放了什么，可以运行 `node scripts/cli.mjs catalog`。目录会随平台更新。调用前以目标接口的实时状态为准；固定演示、待开放的接口和需要特定权限的工具都有各自的使用条件。[Skill 调用规则](SKILL.md) · [如何从需求选择接口](references/routing.md) · [MCP、REST 与模型接入](references/protocols.md)
+
+## 更新安装
+
+本仓库和[官网 Agent 接入包](https://api.talenlabs.com/api-hub/agent)共用同一个 [CLI](scripts/cli.mjs)。已用 Git 安装的用户可在安装目录执行 `git pull --ff-only`，手动导入的用户可重新下载最新 ZIP。市场安装请以平台审核后的更新为准。安装包不会在后台下载并执行新程序。
 
 ## 维护与服务
 

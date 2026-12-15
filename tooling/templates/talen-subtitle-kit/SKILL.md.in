@@ -1,0 +1,34 @@
+---
+name: talen-subtitle-kit
+display_name: 视频转文字与字幕整理
+display_name_en: Video Transcript and Subtitle Kit
+description: 提取抖音、小红书视频口播或 B 站已有字幕。有时间轴时可导出 SRT，只有文字时输出逐字稿。{{summary}}
+description_zh: 提取抖音、小红书视频口播或 B 站已有字幕。有时间轴时可导出 SRT，只有文字时输出逐字稿。{{summary}}
+description_en: Extract spoken text and existing subtitles from Douyin, Xiaohongshu and Bilibili. Format a transcript and an SRT file with original timing.
+examples_zh:
+  - "帮我把这条抖音口播转成带时间轴的字幕。"
+  - "提取这条 B 站视频已有字幕，标出三个可剪辑片段。"
+  - "我有一份 SRT，帮我整理逐字稿。"
+examples_en:
+  - "Transcribe a public Douyin video."
+  - "Find three clips in existing Bilibili subtitles."
+  - "Clean my SRT into a plain transcript."
+version: 1.0.1
+author: 友帮互联（北京）科技有限公司
+---
+
+# 视频转文字与字幕整理
+
+{{query}}
+
+用户提供 SRT 时直接本地运行脚本，保留原文。公开链接按来源选择 douyin-video-transcript、xiaohongshu-video-transcript 或 bilibili-video-subtitle。B 站仅提取公开字幕轨，小红书图片笔记不做口播转写。先检查 point_price，按秒的接口按 setup 加 per_second 乘总秒数向上取整。时长不明时先取得最高点数预算。示例为 5 分钟抖音。
+
+```bash
+node scripts/cli.mjs inspect douyin-video-transcript --url "公开视频链接"
+node scripts/cli.mjs run douyin-video-transcript --url "公开视频链接" --max-points 47 --wait > reply.json
+node scripts/subtitles.mjs reply.json output
+```
+
+输出目录必须是尚不存在的新目录。脚本接受官网回执或 SRT 文件。只有正文时仅输出逐字稿，不编造时间轴。带字幕时附上三个具体剪辑时间点、对应原句和理由。转写不明时使用 status 加原编号核对，不能自动再次提交。
+
+报告实际花费和剩余点数，明确数据来源及缺项。已受理的官网任务用 site-status 查询，API 用 status。{{billing}}

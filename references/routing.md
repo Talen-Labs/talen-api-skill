@@ -5,9 +5,9 @@
 | 用户想得到什么 | 怎么选 |
 | --- | --- |
 | 「杭州现在多少度」「明早会下雨吗」 | 用 `weather-current`。当前天气用 `mode=current`；预报用 `mode=forecast`，按目的地当地时间挑选返回的时段。地点重名先用 `weather-location` 查国家、地区和坐标，再把对应经纬度传给天气接口。按返回要求注明 OpenWeather 来源。 |
-| 「这条 B 站视频是谁发的、多少播放」「读一下这条 X 帖子」 | 分别检查 `bilibili-public-video`、`x-public-post`，参数 `url`。这两个详情工具当前可匿名、限频、零元使用。B 站视频详情含标题、简介和互动数据；X 可返回帖子正文。B 站简介和口播字幕属于不同字段。 |
-| 「这段视频讲了什么」「提取原话」 | 用「字幕」或「文案」加平台检索，检查 `bilibili-video-subtitle` 或 `douyin-video-transcript` 等。核实是否有可读字幕、时长和语种限制。查询前有资料不全时，可返回已取得的标题或简介并标明范围。 |
-| 「这条作品的评论在讨论啥」「作者还发过什么」 | 在[完整工具目录](https://api.talenlabs.com/api-hub/v1/tools)的 `linkActions` 找支持来源的操作。评论用 `social /post-comments`；视频号可查 `/post-comments-plus`。读作品详情看 `/post-detail` 或 `/post-columns`。作者资料查 `/user-profile`，作者作品列表查 `/user-posts`。明确收集范围、排序和实际返回条数。 |
+| 「这条 B 站视频是谁发的、多少播放」「读一下这条 X 帖子」 | 分别检查 `bilibili-public-video`、`x-public-post`，参数 `url`。这两个详情工具在原人民币模式下可匿名、限频、零元使用。点数模式需重新核对报价和身份。B 站视频详情含标题、简介和互动数据；X 可返回帖子正文。B 站简介和口播字幕属于不同字段。 |
+| 「这段视频讲了什么」「提取原话」 | 用「字幕」或「文案」加平台检索，检查 `bilibili-video-subtitle` 或 `douyin-video-transcript` 等。核实是否有可读字幕、时长和语种限制。长视频先看[文案提取与长视频计费](transcription.md)，按整条视频询价。查询前有资料不全时，可返回已取得的标题或简介并标明范围。 |
+| 「这条作品的评论在讨论啥」「作者还发过什么」 | 在[完整工具目录](https://api.talenlabs.com/api-hub/v1/tools)的 `linkActions` 找支持来源的操作。小红书笔记评论用[官网任务](website.md)的 `site-preview comments` 和 `site-run comments`。其他平台评论可用 `social /post-comments`；视频号可查 `/post-comments-plus`。读作品详情看 `/post-detail` 或 `/post-columns`。作者资料查 `/user-profile`，作者作品列表查 `/user-posts`。明确收集范围、排序和实际返回条数。 |
 | 「某平台现在什么内容热门」「搜某个主题」 | 热门榜、热搜词、关键词搜作品、作者作品列表各自输出不同。用「热门」「热搜」「搜索」等短词和平台筛选。要 B 站热门视频时可检查 `bilibili-public-popular`，要匹配指定关键词时检查 `bilibili-search`。 |
 | 「把文件里的声音调大」「用指定模型处理图片」 | 按「音量」「图片理解」等实际动作查找。有些媒体工具只接受可直接下载的媒体 URL，社媒分享页不能当文件输入。核对单价单位、时长、模型及结果有效期。模型工具的 `conditional` 和空价格须结合可用模型及计价说明判断。开发者明确要求模型原生调用时，走[接入协议](protocols.md)。 |
 | 「有哪些免费工具」「看我的余额」「刚才那个任务完成了吗」 | 完整列表用 `catalog`，按用途和报价筛选用 `discover` 加 `inspect`。账户余额用 `balance`，任务进度用 `status <runId>`。使用同一个客户身份查询历史任务；按 `runs` 查已有任务可找回运行编号。 |
@@ -20,7 +20,7 @@ node scripts/cli.mjs inspect weather-current --inputs '{"place":"杭州","countr
 node scripts/cli.mjs run weather-current --inputs '{"place":"杭州","country":"CN","mode":"forecast"}' --max-cny 0 --wait
 ```
 
-这里用目录返回的 `slug`。当前天气服务标明 `requires_auth: true`，需要配置客户 Key，日额度以接口说明为准。预报只能回答返回时间范围内的问题。遇到地名解析失败或天气源暂不可用，先检查原任务的终态。若地点已能确定，可使用实际查得的经纬度查询；仍失败时说明天气源暂不可用。
+以上零元示例仅用于确认没有点数扣费的人民币模式。这里用目录返回的 `slug`。当前天气服务标明 `requires_auth: true`，需要配置客户 Key，日额度以接口说明为准。预报只能回答返回时间范围内的问题。遇到地名解析失败或天气源暂不可用，先检查原任务的终态。若地点已能确定，可使用实际查得的经纬度查询；仍失败时说明天气源暂不可用。
 
 ### 作品链接输入
 

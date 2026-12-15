@@ -16,7 +16,7 @@
 
 - 在 `POST /v1/tools/discover` 搜索用途，用 `POST /v1/tools/inspect` 检查参数、状态和报价。两项都支持匿名请求。
 - `POST /v1/tools/run` 按工具标识传 `slug` 与 `inputs`，按平台与接口传 `provider`、`endpoint` 与 `input`。请求头用 `Content-Type: application/json`。收费工具通过 `Authorization: Bearer <客户 API Key>` 鉴权。单次请求在 `Idempotency-Key` 头中发送唯一业务编号，重试原调用时复用编号、参数和限价。
-- `max_cny` 是按次计费工具的单次人民币上限。要求零费用时，选明示按次且报价为 0 的工具，传 `max_cny: 0`。按秒、按模型用量或金额未知时，先核对计价单位与用户预算。若无法保证用户给出的硬上限，停在报价说明。
+- `max_cny` 是按次计费工具的单次人民币上限。它不能限制点数。点数调用用 `max_points` 或 CLI 的 `--max-points` 指定整单最高点数，不能和人民币限价同时使用。转写按[实际时长结算](transcription.md)。要求零费用时，选明示按次且报价为 0 的工具，传 `max_cny: 0`。按秒、按模型用量或金额未知时，先核对计价单位与用户预算。若无法保证用户给出的硬上限，停在报价说明。
 - 查询进度用 `GET /v1/tools/runs/{runId}`，可加 `?wait=30`。使用原客户身份，匿名任务保持原网络出口。运行回执中的 `cost.status` 为 `pending` 时用原编号复查，已确认金额见 `cost.amount_cny`。账户余额通过带客户密钥的 `GET /v1/balance` 查询。
 
 例如，通过 HTTP 客户端免费检查输入，无需设置客户密钥。

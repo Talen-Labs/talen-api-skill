@@ -1,0 +1,18 @@
+---
+name: talenlabs
+display_name: TalenLabs
+display_name_en: TalenLabs
+description: 通过 TalenLabs 实时目录调用工具怪 API 和官网创作者工具，获取公开作品、评论、字幕、博主数据、热点与天气，查询用量和任务状态。适用于分析链接、搜索选题、获取数据及查询接口。
+description_zh: 输入链接或关键词，查询作品、评论、博主、热榜与字幕。自动核对官网接口和点数，免注册可试用，支持用本人 API Key 共享官网账号额度。
+description_en: Discover and run TalenLabs tools for public posts, comments, creators, trends, subtitles and weather. Check live prices and use trial points or your own account.
+examples_zh:
+  - "看看这篇小红书笔记下面，大家最常问哪些问题？先查用量。"
+  - "搜一下抖音上关于咖啡店选址的作品，按互动数据整理选题。"
+  - "帮我查一下能用哪些接口，还剩多少点。"
+examples_en:
+  - "Estimate the points for collecting public comments on a Xiaohongshu note."
+  - "Find Douyin videos about opening a coffee shop."
+  - "Check the live tool catalog and my available points."
+version: 1.0.1
+author: 友帮互联（北京）科技有限公司
+---

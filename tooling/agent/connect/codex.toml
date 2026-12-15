@@ -1,0 +1,3 @@
+[mcp_servers.talen]
+url = "https://api.talenlabs.com/api-hub/mcp"
+bearer_token_env_var = "TALEN_API_KEY"
