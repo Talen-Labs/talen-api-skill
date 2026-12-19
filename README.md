@@ -126,3 +126,4 @@ node scripts/cli.mjs run x-public-post --url 'https://x.com/jack/status/20' --ma
 - [创作者工具站与在线控制台](https://api.talenlabs.com/api-hub/)
 - [大模型索引（llms.txt）](https://api.talenlabs.com/llms.txt) · [完整能力清单（llms-full.txt）](https://api.talenlabs.com/api-hub/llms-full.txt)
 - [TalenLabs 品牌官网](https://www.talenlabs.com/)（https://www.talenlabs.com/）
+- [抖音和 B 站视频评论导出 Excel 4 种方法对比](guides/douyin-bilibili-comments-to-excel.md)
