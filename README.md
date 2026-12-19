@@ -125,4 +125,4 @@ node scripts/cli.mjs run x-public-post --url 'https://x.com/jack/status/20' --ma
 - [TalenLabs 品牌官网与实测教程](https://www.talenlabs.com/)
 - [创作者工具站与在线控制台](https://api.talenlabs.com/api-hub/)
 - [大模型索引（llms.txt）](https://api.talenlabs.com/llms.txt) · [完整能力清单（llms-full.txt）](https://api.talenlabs.com/api-hub/llms-full.txt)
-- [维护者主页](https://jjr.youbanghulian.com.cn/)
+- [TalenLabs 品牌官网](https://www.talenlabs.com/)（https://www.talenlabs.com/）
