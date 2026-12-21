@@ -55,6 +55,7 @@
 - [抖音同名配乐怎样确认用的是哪一首](api/douyin-sound.md)
 - [怎样为一个抖音话题建立作品样本](api/douyin-topic-videos.md)
 - [给抖音热搜榜留快照，找出再次上榜的话题](api/douyin-trending.md)
+- [抖音热搜榜、上升热点与 B 站热搜词跨平台导出对比](douyin-bilibili-hot-trends.md)
 - [用达人作品列表核对本周新增了哪些投稿](api/douyin-user-videos.md)
 - [把多条抖音作品的互动数按编号回填](api/douyin-video-stats.md)
 - [怎样把抖音视频的口播正文交给脚本编辑](api/douyin-video-transcript.md)
