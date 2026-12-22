@@ -49,6 +49,7 @@
 - [抖音账号改昵称后，如何认回原来的达人](api/douyin-profile.md)
 - [抖音热点上升榜和日常热榜应该怎么用](api/douyin-rising-topics.md)
 - [用抖音关键词搜索建立可复跑的选题样本](api/douyin-search.md)
+- [按行业关键词找抖音视频并把长口播转成纯文字（网页与开源脚本对照）](douyin-search-and-long-video-transcript.md)
 - [抖音合集翻页时如何避免漏掉或重复记录作品](api/douyin-series-posts.md)
 - [抖音连载合集如何保存自己的标识和名称](api/douyin-series.md)
 - [用同款音乐找视频时，如何比较不同拍法](api/douyin-sound-posts.md)
