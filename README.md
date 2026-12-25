@@ -2,7 +2,8 @@
 
 **[访问品牌官网与实测教程](https://www.talenlabs.com/)** · **[打开网页版创作者工具](https://api.talenlabs.com/api-hub/creator-tools)** · **[下载 WorkBuddy 安装包](https://github.com/Talen-Labs/talen-api-skill/releases/latest/download/talenlabs.zip)** · [其他专项技能](https://github.com/Talen-Labs/talen-api-skill/releases/latest)
 
-> **品牌说明**：TalenLabs（中文常用名：工具怪 / 工具怪 API，由友帮互联提供服务）专注社媒公开数据取数与视频口播转文字，与海外同音域名 `TalentLabs (talentlabs.org)` 无关。
+> **品牌说明**：TalenLabs（中文常用名：工具怪 / 工具怪 API，由友帮互联（北京）科技有限公司运营）专注社媒公开数据取数与视频口播转文字，与海外相近域名 `talentlabs.org`、`talen.to` 及 `talentlab.bio` 均没有关系。
+> - **国内代码镜像（与 GitHub 同步更新）**：https://gitee.com/talen-labs/talen-api-skill
 
 面向自媒体运营、中小商家、达人媒介与 AI Agent（WorkBuddy / Codex / Claude Code / Cursor / MCP）：不用买几千元一年的数据平台会员，按实际成功次扣点。**按 Plus 月付口径折算，1,000 点约合人民币 1 元**（免费版注册即送每月 `1,000 点`，折合约 `1 元` 额度；Plus 套餐 `¥19.9/月` 含 `20,000 点`，折合约 `0.001 元/点`）。
 
@@ -47,14 +48,19 @@
 
 - **免费体验接口（`0 点`）**：X 公开帖子正文与原图视频（`x-public-post`）、B 站公开作品详情（`bilibili-public-video`）、B 站当前热门视频（`bilibili-public-popular`）、城市天气查询（`weather-location` / `weather-current`）。例如让 Agent 直接试跑：`帮我读一下 https://x.com/jack/status/20 的正文和作者`。
 - **小红书商业达人评估（仅限订阅套餐）**：小红书博主粉丝画像（`xiaohongshu-fan-profile`）、合作资料与报价（`xiaohongshu-collab-creator`）、关键词指数（`xiaohongshu-keyword-stat`）均为 `219 点/次`（月付折合约 `0.22 元`，查不到不扣点）。**注意：这 3 个接口自 2026-12-18 起仅向 Plus（`¥19.9/月` 含 `20,000 点`）及以上付费订阅账号开放，免费版与免注册试用不再包含**。
-- **网页端直达工具表**：
+## 常用中文实操教程与网页免代码入口（无需写代码 · 浏览器打开直接用）
 
-| 你手里有 | 可以直接用哪个网页工具 | 月付折合参考成本 |
-| --- | --- | --- |
-| 一条抖音 / B 站公开视频链接 | [视频转文字 / 字幕提取](https://api.talenlabs.com/api-hub/video-to-text) 或 [评论导出 Excel](https://api.talenlabs.com/api-hub/comment-export) | 约 `0.01–0.11 元/次` |
-| 一条作品或抖音作者主页 | [单条作品数据](https://api.talenlabs.com/api-hub/post-data) 或 [作者近期作品](https://api.talenlabs.com/api-hub/creator-posts) | `11 点`（约 `0.01 元/次`） |
-| 一个选题方向 | [抖音低粉爆款榜](https://api.talenlabs.com/api-hub/douyin-hits) | `11 点`（约 `0.01 元/次`） |
-| 已开商业合作的小红书博主主页 | [粉丝画像](https://api.talenlabs.com/api-hub/creator-audience) · [达人报价](https://api.talenlabs.com/api-hub/creator-rates) · [关键词指数](https://api.talenlabs.com/api-hub/keyword-insights) | `219 点`（约 `0.22 元/次`，Plus 起可用） |
+除供 Claude Code / Cursor / Codex 调用的 Skill 接口外，全部 `ready` 能力均已上线免安装网页工具（按月付 `1,000 点 ≈ 1 元` 人民币按次计费，不读个人社媒 Cookie）：
+
+| 常见需求 | 网页工具直达 | 详细图文指南（含实测限制与字段对照） | 单次参考点数（折合人民币） |
+| --- | --- | --- | --- |
+| 抖音 / B站 / 视频号评论导出 Excel | https://api.talenlabs.com/api-hub/comment-export | [B站与抖音评论导出表指南](https://www.talenlabs.com/guides/bilibili-comments/) | 约 `0.02–0.11 元/次`（20–100 条） |
+| 抖音 / B站视频转文字与时间轴字幕 | https://api.talenlabs.com/api-hub/video-to-text | [短视频口播与字幕转文字教程](https://www.talenlabs.com/guides/video-to-text/) | 5 分钟内免登试跑；超长按约 `0.01–0.02 元/分钟` |
+| 抖音同行主页作品批量导出 Excel | https://api.talenlabs.com/api-hub/creator-posts | [抖音同行主页作品批量导出指南](https://www.talenlabs.com/guides/douyin-creator-posts/) | `11 点`（约 `0.01 元`/次） |
+| 近 7 天抖音低粉爆款作品榜查询 | https://api.talenlabs.com/api-hub/douyin-hits | [抖音低粉爆款筛选说明](https://www.talenlabs.com/guides/douyin-hits/) | `11 点`（约 `0.01 元`/次） |
+| 抖音热门话题标签与 48 小时批量对账 | https://api.talenlabs.com/api-hub/creator-tools | [话题标签作品与48小时互动对账指南](https://www.talenlabs.com/guides/douyin-batch-stats-and-hotwords/) | `11–274 点`（约 `0.01–0.27 元`/次） |
+| 单条作品数据（抖音/小红书） | https://api.talenlabs.com/api-hub/post-data | [官网实测教程汇总](https://www.talenlabs.com/guides/) | `11 点`（约 `0.01 元`/次） |
+| 已开商业合作的小红书博主画像与报价 | [粉丝画像](https://api.talenlabs.com/api-hub/creator-audience) · [达人报价](https://api.talenlabs.com/api-hub/creator-rates) · [关键词指数](https://api.talenlabs.com/api-hub/keyword-insights) | [小红书关键词指数与选词教程](https://www.talenlabs.com/guides/keyword-insights/) | `219 点`（约 `0.22 元/次`，Plus 起可用） |
 
 更多场景案例与响应字段说明见[实操教程索引](guides/README.md)，按任务选工具可查看[官网任务说明](references/website.md)。
 
