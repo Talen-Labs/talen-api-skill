@@ -60,6 +60,7 @@
 - [飞书多维表格批量提取抖音文案：粘贴视频链接自动回填一整列指南](feishu-douyin-transcript.md)
 - [给抖音热搜榜留快照，找出再次上榜的话题](api/douyin-trending.md)
 - [抖音热搜榜、上升热点与 B 站热搜词跨平台导出对比](douyin-bilibili-hot-trends.md)
+- [抖音热门榜单查询与热搜词导出 Excel（配合批量互动统计）](douyin-trending-and-batch-export.md)
 - [用达人作品列表核对本周新增了哪些投稿](api/douyin-user-videos.md)
 - [把多条抖音作品的互动数按编号回填](api/douyin-video-stats.md)
 - [怎样把抖音视频的口播正文交给脚本编辑](api/douyin-video-transcript.md)
