@@ -58,6 +58,7 @@
 - [按抖音话题标签与 B 站动态筛同行样片与 UP 主](douyin-topic-and-hashtag.md)
 - [发片前找抖音热门内容词与发后 48 小时批量对账指南](douyin-batch-stats-and-hotwords.md)
 - [飞书多维表格批量提取抖音文案：粘贴视频链接自动回填一整列指南](feishu-douyin-transcript.md)
+- [抖音视频转文字在线工具对比：5 分钟内免登号试用、带时间轴导出逐字稿实测](douyin-video-transcript-vs-bilibili-subtitle.md)
 - [给抖音热搜榜留快照，找出再次上榜的话题](api/douyin-trending.md)
 - [抖音热搜榜、上升热点与 B 站热搜词跨平台导出对比](douyin-bilibili-hot-trends.md)
 - [抖音热门榜单查询与热搜词导出 Excel（配合批量互动统计）](douyin-trending-and-batch-export.md)
