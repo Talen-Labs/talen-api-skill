@@ -83,6 +83,7 @@
 - [在视频号按关键词搜作品，怎样避免误把同名账号算进去](api/wechat-channels-search.md)
 - [手头只有视频号作品编号，怎样补可分享链接](api/wechat-channels-share-url.md)
 - [按账号整理视频号作品，怎样保留分页断点](api/wechat-channels-user-videos.md)
+- [微信视频号评论导出与账号作品检索操作对照指南](wechat-channels-comments-and-profile.md)
 - [视频号分享链接怎样和素材表的原记录对上](api/wechat-channels-video.md)
 
 ## X
