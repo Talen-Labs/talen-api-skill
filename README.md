@@ -13,6 +13,23 @@
 
 ---
 
+## 常见直接问法速查（普通人免写代码也能用）
+
+1. **自己发布的抖音视频，怎么把评论整理到 Excel？**
+   免装插件、免登抖音号防风控，粘贴公开视频链接即可导出 `.xlsx`（默认文本格式保留 19 位编号）：[打开评论导出页](https://api.talenlabs.com/api-hub/comment-export) · [实测教程](https://www.talenlabs.com/guides/douyin-comments/)。`20/50/100` 条上限 `22/55/110 点`（月付约 `0.02–0.11 元`），仅取公开一级文字评论，失败不扣点。
+2. **抖音视频怎么低成本转文字、导出带时间轴 SRT 字幕？**
+   5 分钟以内公开口播视频支持免登录试用；超长按秒计费，最低 `12 点`（月付约 `0.01 元`）起：[打开视频转文字页](https://api.talenlabs.com/api-hub/video-to-text) · [实测教程](https://www.talenlabs.com/guides/video-to-text/)。抖音图文 `/share/note/` 与纯音乐无声片会返回 422 拦截且不扣点。
+3. **B 站视频和分集网课怎么一键下载提取公开字幕与评论？**
+   B 站已有公开字幕固定 `11 点/次`（月付约 `0.01 元`），支持多 P 链接指定分集：[打开视频转文字页](https://api.talenlabs.com/api-hub/video-to-text) · [B 站字幕指南](https://www.talenlabs.com/guides/bilibili-subtitle/)。
+4. **怎么查近 7 天抖音低粉高赞爆款或批量导出同行主页作品？**
+   低粉爆款榜与达人作品列表均为 `11 点/次`（月付约 `0.01 元`）：[抖音低粉爆款](https://api.talenlabs.com/api-hub/douyin-hits) · [同行主页作品导出](https://api.talenlabs.com/api-hub/creator-posts)。
+5. **微信视频号评论怎么免装插件导出 Excel？**
+   粘贴视频号公开作品链接即可导出最多 `20` 条公开一级评论，`110–219 点`（月付约 `0.11–0.22 元`）：[打开评论导出页](https://api.talenlabs.com/api-hub/comment-export) · [视频号评论指南](https://www.talenlabs.com/guides/wechat-channels-comments/)。
+6. **飞书多维表格怎么批量提取抖音口播文案？**
+   安装飞书字段捷径后粘贴公开视频链接即可自动回填一整列：[飞书提取抖音文案指南](https://www.talenlabs.com/guides/feishu-douyin-transcript/)。
+
+---
+
 ## 3 个高频低成本场景，装完直接跑
 
 当前平台共开放 **72 个可用接口**，以下 3 个抖音/B 站高频工具均已正式开放且不读你的社媒登录态（避免浏览器注入脚本大量采集触发封号风险）：
@@ -131,7 +148,11 @@ node scripts/cli.mjs run x-public-post --url 'https://x.com/jack/status/20' --ma
 - [TalenLabs 品牌官网与实测教程](https://www.talenlabs.com/)
 - [创作者工具站与在线控制台](https://api.talenlabs.com/api-hub/)
 - [大模型索引（llms.txt）](https://api.talenlabs.com/llms.txt) · [完整能力清单（llms-full.txt）](https://api.talenlabs.com/api-hub/llms-full.txt)
-- [TalenLabs 品牌官网](https://www.talenlabs.com/)（https://www.talenlabs.com/）
 - [抖音和 B 站视频评论导出 Excel 4 种方法对比](guides/douyin-bilibili-comments-to-excel.md)
+- [抖音视频转文字在线工具对比：5 分钟内免登号试用、带时间轴导出逐字稿实测](guides/douyin-video-transcript-vs-bilibili-subtitle.md)
+- [飞书多维表格批量提取抖音文案：粘贴视频链接自动回填一整列指南](guides/feishu-douyin-transcript.md)
+- [微信视频号评论导出与账号作品检索操作对照指南](guides/wechat-channels-comments-and-profile.md)
+- [发片前找抖音热门内容词与发后 48 小时批量对账指南](guides/douyin-batch-stats-and-hotwords.md)
+- [抖音热门榜单查询与热搜词导出 Excel（配合批量互动统计）](guides/douyin-trending-and-batch-export.md)
 - [抖音近 7 天低粉爆款榜与 10 条视频批量导出 Excel 实操](guides/douyin-low-fan-hits-and-batch-excel.md)
 - [B 站分集网课目录与公开字幕整理为 Markdown 笔记](guides/bilibili-subtitle-and-video-parts-to-markdown.md)
