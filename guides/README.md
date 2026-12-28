@@ -37,6 +37,7 @@
 
 ## 抖音
 
+- [抖音低粉爆款怎么找？手动刷榜单、开源脚本与免登在线工具实测对比](douyin-low-fan-hits-tools-compare.md)
 - [抖音评论导出 Excel 与视频转文字怎么选？四类常见做法实测对比](compare-douyin-comments-and-video-to-text-methods.md)
 - [抖音挑战榜如何整理成可执行的拍摄候选表](api/douyin-challenges.md)
 - [做本地内容，怎样固定抖音城市热点的比较范围](api/douyin-city-trends.md)
