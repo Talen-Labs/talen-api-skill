@@ -37,6 +37,7 @@
 
 ## 抖音
 
+- [抖音评论导出 Excel 与视频转文字怎么选？四类常见做法实测对比](compare-douyin-comments-and-video-to-text-methods.md)
 - [抖音挑战榜如何整理成可执行的拍摄候选表](api/douyin-challenges.md)
 - [做本地内容，怎样固定抖音城市热点的比较范围](api/douyin-city-trends.md)
 - [怎么取抖音指定评论下面的回复](api/douyin-comment-replies.md)
