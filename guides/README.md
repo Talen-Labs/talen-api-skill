@@ -10,6 +10,7 @@
 
 ## B站
 
+- [B站评论和弹幕怎么导出 Excel？插件、脚本与免登录网页工具实测对比](bilibili-comments-danmaku-tools-compare.md)
 - [B 站视频评论导出 Excel、楼中楼回复与弹幕高密时段对照指南](bilibili-comments-subreplies-and-danmaku.md)
 - [如何按单集整理 B 站番剧评论](api/bilibili-bangumi-comments.md)
 - [B 站番剧的季度资料应该如何建档](api/bilibili-bangumi.md)
