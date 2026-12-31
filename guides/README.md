@@ -39,6 +39,7 @@
 
 ## 抖音
 
+- [抖音同行主页作品怎么批量导表？抄表、脚本与在线工具实测对比](douyin-creator-posts-tools-compare.md)
 - [飞书多维表格怎么批量提取抖音文案与评论？三种接入方式实测对比](feishu-bitable-short-video-tools-compare.md)
 - [抖音热点与低粉爆款链接清洗去重及评分指南](douyin-topics-clean-and-low-fan-score.md)
 - [抖音同行主页作品批量导出 Excel 与转文字前图文分流实操指南](douyin-creator-posts-batch-and-note-filter.md)
