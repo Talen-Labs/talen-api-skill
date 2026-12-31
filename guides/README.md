@@ -148,3 +148,16 @@
 - [把 B 站收藏夹做成学习清单，刷新后还留得住“已学完”吗？](https://www.bilibili.com/opus/1280850116339564550)
 - [视频剪掉前 12 秒，旧字幕该往前挪多少？](https://www.bilibili.com/opus/1280852495767175238)
 - [想比较两期 B 站投稿，为什么我先把播放量高的那期移出了表？](https://www.bilibili.com/opus/1280852500024393734)
+
+## 飞书公开实操手册
+
+以下手册均已在飞书开放「互联网获得链接的人可阅读」，可直接在浏览器打开或作为多维表格与工具选型参考：
+
+- [不用写循环分页工作流，一张飞书多维表格配合网页工具核验达人弹幕与楼中楼追问](https://s24u7xr5dc.feishu.cn/wiki/SkMlwHWUQiijnCkhtuQcIDhrnok)
+- [运营和店长不用盯手机抄数：怎么在飞书多维表格配合网页工具做内容词选品与 48 小时互动对账](https://s24u7xr5dc.feishu.cn/wiki/U1Dtw11VviFWNIkhfUicl7ebn9d)
+- [抖音评论导出 Excel 哪种方法最稳？四类常见方式实测对比](https://s24u7xr5dc.feishu.cn/wiki/QWBtw2uNbipJ4pkI7QRc9rxVnYg)
+- [抖音和 B 站视频转文字怎么选？四类常见做法实测对比](https://s24u7xr5dc.feishu.cn/wiki/KqJqwXBYDiE62Bki4r7c05J9nhh)
+- [抖音低粉爆款怎么找？1 分钱拉近 7 天低粉高赞榜实操手册](https://s24u7xr5dc.feishu.cn/wiki/JaARwHxrCi2eISkG9eGclHLQngg)
+- [B 站评论、楼中楼与公开字幕怎么导出整理进表格？](https://s24u7xr5dc.feishu.cn/wiki/RpvwweZW9i86zckqYPwcsIlqnzd)
+- [抖音同行近期作品批量导表与 48 小时互动增量复盘手册（TalenLabs）](https://s24u7xr5dc.feishu.cn/wiki/Aju8wdTeHiflVDkwHHhcHF3Jndb)
+- [小红书与视频号公开评论怎么区分免费导出与 Plus 达人研究接口？](https://s24u7xr5dc.feishu.cn/wiki/OvPlwmEnYiaDSgkAEbvcdWSynzg)
