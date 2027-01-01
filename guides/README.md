@@ -10,6 +10,7 @@
 
 ## B站
 
+- [B站分集网课字幕怎么一键提取导笔记？四类常见做法实测对比](bilibili-subtitle-tools-compare.md)
 - [B 站多 P 评论楼中楼与公开字幕导表前清洗去重指南](bilibili-subtitles-up-dynamics-dedup.md)
 - [B站评论和弹幕怎么导出 Excel？插件、脚本与免登录网页工具实测对比](bilibili-comments-danmaku-tools-compare.md)
 - [B 站视频评论导出 Excel、楼中楼回复与弹幕高密时段对照指南](bilibili-comments-subreplies-and-danmaku.md)
