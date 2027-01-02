@@ -40,6 +40,7 @@
 
 ## 抖音
 
+- [抖音话题标签热词与上升热点怎么查？四类常见方法对比](douyin-topic-hashtag-tools-compare.md)
 - [短视频口播文案与批量数据导出怎么接进 AI 和脚本？三类常见接入方式实测对比](video-transcript-api-and-mcp-tools-compare.md)
 - [抖音同行主页作品怎么批量导表？抄表、脚本与在线工具实测对比](douyin-creator-posts-tools-compare.md)
 - [飞书多维表格怎么批量提取抖音文案与评论？三种接入方式实测对比](feishu-bitable-short-video-tools-compare.md)
